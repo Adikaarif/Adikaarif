@@ -21,7 +21,7 @@
 **About Me**
 - 🎓 Currently pursuing a **D4 in Internet Engineering (Teknologi Rekayasa Internet)** at Politeknik Elektronika Negeri Surabaya (PENS).
 - 💼 Previously interned as a **Web Developer at Venturo**, focusing on API integration, slicing design, and QA (July 2024 - April 2025).
-- 🚀 Exploring AI frameworks (Scikit-Learn, PyTorch), Web3 smart contracts on Monad, and IoT robotics (ESP32).
+- 🚀 Exploring AI, Web3, and IoT robotics.
 
 **Tech Stack & Tools**
 <p align="left">
@@ -36,6 +36,5 @@
 </p>
 
 **Featured Projects**
-* **SAMBAT:** Centralized aspiration platform powered by NLP for sentiment analysis. (on progress)
-* **Sociomap:** Blockchain & AHP-based decision support system proposal for poverty mapping. (on progress)
-* **Perpusd4:** Full-stack library management system featuring complex PostgreSQL views, PHP backend, and vanilla JS frontend. (on progress)
+* **SAMBAT:** Centralized aspiration platform powered by NLP for sentiment analysis.
+* **AND MANY MORE**
