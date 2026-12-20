@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi, I'm Adika Arif Hidayat 👋</h1>
   <h3>Full Stack Developer | AI & IoT Enthusiast</h3>
-  <p>Undergraduate Internet Engineering Student at PENS | Ex-Web Developer Intern @ Venturo</p>
+  <p>Undergraduate Internet Engineering Student at PENS</p>
 
   <p align="center">
     <a href="https://www.linkedin.com/in/adikaarifhidayat/" target="_blank">
